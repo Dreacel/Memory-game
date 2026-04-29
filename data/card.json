@@ -1,0 +1,17 @@
+[
+    {
+        "image": "./assets/Happy.png",
+        "name": "Happy"
+    },
+
+    {
+        "image": "./assets/Worry.png",
+        "name": "Worry"
+    },
+
+    {
+        "image": "./assets/Sad.png",
+        "name": "Sad"
+    }
+
+]
